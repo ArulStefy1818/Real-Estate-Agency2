@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+MOBILE MENU
+==========================-->
+
+<button class="menu-btn" id="menuBtn">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" id="closeBtn">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Logo -->
+
+    <a href="admin.html" class="logo">
+
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+    </a>
+
+    <!-- Menu -->
+
+    <ul>
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-properties.html">
+                <i class="fa-solid fa-building"></i>
+                Properties
+            </a>
+        </li>
+
+        <li>
+            <a href="customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="bookings.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Bookings
+            </a>
+        </li>
+
+        <li>
+            <a href="payments.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Payments
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!--=========================
+PAYMENT TRANSACTION SECTION
+==========================-->
+
+<section class="transaction-wrapper">
+
+
+<div class="transaction-header">
+
+<div>
+
+<span>TRANSACTION MANAGEMENT</span>
+
+<h2>Customer Payment Records</h2>
+
+<p>
+View, track and manage all property payment transactions,
+invoices and payment verification details.
+</p>
+
+</div>
+
+
+<a href="404-admin.html" class="transaction-add-btn">
+
+<i class="fa-solid fa-file-invoice-dollar"></i>
+
+Create Invoice
+
+</a>
+
+
+</div>
+
+<!--=========================
+PAYMENT LIST
+==========================-->
+
+
+<div class="payment-list-box">
+
+
+<h3>
+Latest Transactions
+</h3>
+
+
+
+<div class="payment-list-item">
+
+
+
+<div class="payment-profile">
+
+
+<img src="teste1.webp">
+
+
+<div>
+
+<h4>
+Arun Kumar
+</h4>
+
+<p>
+Luxury Villa Purchase
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Transaction ID
+</span>
+
+<strong>
+TXN458921
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Amount
+</span>
+
+<strong>
+₹2.5 Cr
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-method">
+
+
+<i class="fa-solid fa-credit-card"></i>
+
+Card Payment
+
+
+</div>
+
+
+
+
+<span class="transaction-completed">
+Completed
+</span>
+
+
+
+
+<button class="transaction-view-btn"
+onclick="viewPayment(this)">
+
+<i class="fa-solid fa-eye"></i>
+
+Details
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="payment-list-item">
+
+
+
+<div class="payment-profile">
+
+
+<img src="teste2.webp">
+
+
+<div>
+
+<h4>
+Priya Sharma
+</h4>
+
+<p>
+Premium Apartment Booking
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Transaction ID
+</span>
+
+<strong>
+TXN458922
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Amount
+</span>
+
+<strong>
+₹85 Lakh
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-method">
+
+
+<i class="fa-solid fa-building-columns"></i>
+
+Bank Transfer
+
+
+</div>
+
+
+
+
+<span class="transaction-pending">
+Pending
+</span>
+
+
+
+
+<button class="transaction-view-btn"
+onclick="viewPayment(this)">
+
+<i class="fa-solid fa-eye"></i>
+
+Details
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="payment-list-item">
+
+
+
+<div class="payment-profile">
+
+
+<img src="teste3.webp">
+
+
+<div>
+
+<h4>
+Rahul Singh
+</h4>
+
+<p>
+Commercial Office Space
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Transaction ID
+</span>
+
+<strong>
+TXN458923
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-info">
+
+
+<span>
+Amount
+</span>
+
+<strong>
+₹1.2 Cr
+</strong>
+
+
+</div>
+
+
+
+
+
+<div class="payment-method">
+
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+UPI Payment
+
+
+</div>
+
+
+
+
+<span class="transaction-failed">
+Failed
+</span>
+
+
+
+
+<button class="transaction-view-btn"
+onclick="viewPayment(this)">
+
+<i class="fa-solid fa-eye"></i>
+
+Details
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!--=========================
+PAYMENT TIMELINE
+==========================-->
+
+
+
+<section class="payment-timeline">
+
+
+<h3>
+Payment Activity Timeline
+</h3>
+
+
+
+
+<div class="timeline-item">
+
+
+<i class="fa-solid fa-circle-check"></i>
+
+
+<div>
+
+<h4>
+Payment Verified
+</h4>
+
+<p>
+Arun Kumar payment approved for Luxury Villa
+</p>
+
+<small>
+Today, 10:30 AM
+</small>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="timeline-item">
+
+
+<i class="fa-solid fa-clock"></i>
+
+
+<div>
+
+<h4>
+Payment Under Review
+</h4>
+
+<p>
+Priya Sharma bank payment verification pending
+</p>
+
+<small>
+Today, 09:15 AM
+</small>
+
+</div>
+
+
+</div>
+
+<div class="timeline-item">
+
+
+<i class="fa-solid fa-circle-xmark"></i>
+
+
+<div>
+
+<h4>
+Payment Rejected
+</h4>
+
+<p>
+Rahul Singh UPI transaction failed
+</p>
+
+<small>
+Yesterday, 06:45 PM
+</small>
+
+</div>
+
+
+</div>
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

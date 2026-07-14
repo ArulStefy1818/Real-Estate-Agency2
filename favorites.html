@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StacklyHub | Client Dashboard</title>
+
+
+<link rel="stylesheet" href="client.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<!--=========================
+MOBILE MENU BUTTON
+==========================-->
+
+
+<button class="client-menu-btn" id="clientMenuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="client-overlay" id="clientOverlay"></div>
+
+
+
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+
+<aside class="client-sidebar" id="clientSidebar">
+
+
+<button class="client-close-btn" id="clientCloseBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+
+
+<!-- LOGO -->
+
+
+<a href="client.html" class="client-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+
+<!-- MENU -->
+
+
+<ul>
+
+
+<li>
+<a href="client.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="property-list.html">
+
+<i class="fa-solid fa-building"></i>
+
+Properties
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="my-bookings.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Bookings
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Favorites
+
+</a>
+</li>
+
+
+<li>
+<a href="client-payments.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payments
+
+</a>
+</li>
+
+
+<li>
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+</aside>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+
+
+<div class="client-main">
+
+
+
+<!-- TOP BAR -->
+
+
+<header class="client-topbar">
+
+
+<h2>
+Client Dashboard
+</h2>
+
+
+
+<div class="client-email">
+
+
+<i class="fa-solid fa-user-circle"></i>
+
+
+<span id="clientEmail">
+client@gmail.com
+</span>
+
+
+</div>
+
+
+
+</header>
+
+<!--=========================================
+FAVORITES BANNER
+==========================================-->
+
+<section class="favorites-banner">
+
+    <div class="favorites-banner-content">
+
+        <span>MY FAVORITES</span>
+
+        <h1>Your Saved Dream Properties</h1>
+
+        <p>
+            Easily access all your favorite properties in one place.
+            Compare listings and book your next property visit anytime.
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+FAVORITE PROPERTY LIST
+==========================================-->
+
+<section class="favorite-properties">
+
+    <div class="section-title">
+
+        <h2>Saved Properties</h2>
+
+        <p>Your shortlisted properties</p>
+
+    </div>
+
+    <div class="favorite-grid">
+
+        <!-- Property 1 -->
+
+        <div class="favorite-card">
+
+            <img src="villa1.webp" alt="Villa">
+
+            <div class="favorite-content">
+
+                <span class="favorite-tag">
+                    For Sale
+                </span>
+
+                <h3>Luxury Villa</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Chennai
+
+                </p>
+
+                <div class="favorite-features">
+
+                    <span>
+                        <i class="fa-solid fa-bed"></i>
+                        4 Beds
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-bath"></i>
+                        3 Baths
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        2500 Sq.ft
+                    </span>
+
+                </div>
+
+                <h2>₹2.50 Crore</h2>
+
+                <div class="favorite-buttons">
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                    <button class="remove-favorite">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Property 2 -->
+
+        <div class="favorite-card">
+
+            <img src="apartment.webp" alt="Apartment">
+
+            <div class="favorite-content">
+
+                <span class="favorite-tag new">
+                    New Launch
+                </span>
+
+                <h3>Premium Apartment</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Bangalore
+
+                </p>
+
+                <div class="favorite-features">
+
+                    <span>
+                        <i class="fa-solid fa-bed"></i>
+                        3 Beds
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-bath"></i>
+                        2 Baths
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        1600 Sq.ft
+                    </span>
+
+                </div>
+
+                <h2>₹95 Lakh</h2>
+
+                <div class="favorite-buttons">
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                    <button class="remove-favorite">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Property 3 -->
+
+        <div class="favorite-card">
+
+            <img src="office.webp" alt="Office">
+
+            <div class="favorite-content">
+
+                <span class="favorite-tag commercial">
+                    Commercial
+                </span>
+
+                <h3>Office Space</h3>
+
+                <p>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Coimbatore
+
+                </p>
+
+                <div class="favorite-features">
+
+                    <span>
+                        <i class="fa-solid fa-building"></i>
+                        Office
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-car"></i>
+                        Parking
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        3200 Sq.ft
+                    </span>
+
+                </div>
+
+                <h2>₹1.35 Crore</h2>
+
+                <div class="favorite-buttons">
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                    <button class="remove-favorite">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+RECENTLY SAVED
+==========================================-->
+
+<section class="recent-favorites">
+
+    <div class="section-title">
+
+        <h2>Recently Saved</h2>
+
+        <p>Latest properties added to favorites</p>
+
+    </div>
+
+    <div class="recent-favorite-grid">
+
+        <div class="recent-favorite-card">
+
+            <i class="fa-solid fa-house"></i>
+
+            <h4>Beach Villa</h4>
+
+            <span>Saved Today</span>
+
+        </div>
+
+        <div class="recent-favorite-card">
+
+            <i class="fa-solid fa-building"></i>
+
+            <h4>Luxury Apartment</h4>
+
+            <span>Saved Yesterday</span>
+
+        </div>
+
+        <div class="recent-favorite-card">
+
+            <i class="fa-solid fa-city"></i>
+
+            <h4>Commercial Office</h4>
+
+            <span>Saved 2 Days Ago</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+COMPARE FAVORITES
+==========================================-->
+
+<section class="compare-section">
+
+    <div class="compare-box">
+
+        <h2>Compare Your Favorite Properties</h2>
+
+        <p>
+            Compare shortlisted properties side by side before making
+            your final booking decision.
+        </p>
+
+        <a href="404-client.html">
+
+            <i class="fa-solid fa-code-compare"></i>
+
+            Compare Now
+
+        </a>
+
+    </div>
+
+</section>
+
+<script src="client.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VillaHub | Real Estate Agency</title>
+
+<link rel="stylesheet" href="index.css">
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+rel="stylesheet">
+
+<link
+href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header id="header">
+
+<div class="container">
+
+<a href="index.html" class="logo">
+
+<img src="Stackly-logo-Blue.webp" alt="Logo">
+
+</a>
+
+<nav class="desktop-menu">
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="properties.html">Properties</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="contact.html" class="active">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<div class="header-right">
+
+<a href="login.html" class="login-btn">
+
+<i class="fa-solid fa-user"></i>
+
+Login
+
+</a>
+
+<button id="menuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+<div class="mobile-top">
+
+<a href="index.html" class="mobile-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+<button id="closeBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="properties.html">Properties</a></li>
+
+<li><a href="blog.html">Blog</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<a href="login.html" class="mobile-login">
+
+<i class="fa-solid fa-user"></i>
+
+Login
+
+</a>
+
+</div>
+
+<!--=========================================
+CONTACT PAGE BANNER
+==========================================-->
+
+<section class="contact-banner">
+
+    <div class="container">
+
+        <div class="contact-banner-content" data-aos="fade-up">
+
+            <span class="contact-subtitle">
+                ✦ Get In Touch
+            </span>
+
+            <h1>
+                Contact Us
+            </h1>
+
+            <p>
+                Have questions about buying, selling, or investing in real estate?
+                Our experienced team is here to provide expert guidance and help you
+                find the perfect property.
+            </p>
+
+            <div class="contact-breadcrumb">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <span>/</span>
+
+                <span>
+                    Contact
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+CONTACT SECTION
+==========================================-->
+
+<section class="contact-section">
+
+    <div class="container">
+
+        <div class="contact-wrapper">
+
+            <!-- Left Side -->
+
+            <div class="contact-info" data-aos="fade-right">
+
+                <span class="contact-tag">
+                    Schedule A Visit
+                </span>
+
+                <h2>
+                    Your Future Home Awaits <br>
+                    Book a Visit Now
+                </h2>
+
+                <div class="contact-image">
+
+                    <img src="News-4.webp" alt="Luxury Villa">
+
+                    <div class="contact-card">
+
+                        <div class="contact-box">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <div>
+
+                                <h4>Location</h4>
+
+                                <p>
+                                    Chennai, Tamil Nadu,<br>
+                                    India
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="contact-box">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <div>
+
+                                <h4>Email</h4>
+
+                                <p>
+                                    info@stacklyhub.com
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="contact-form" data-aos="fade-left">
+
+                <form id="contactForm">
+
+<div class="form-grid">
+
+<div class="form-group">
+<label>First Name *</label>
+<input type="text" id="name" placeholder="Your Full Name">
+</div>
+
+<div class="form-group">
+<label>Email Address *</label>
+<input type="email" id="email" placeholder="Your Email Address">
+</div>
+
+<div class="form-group">
+<label>Phone Number *</label>
+<input type="tel" id="phone" placeholder="Your Number">
+</div>
+
+<div class="form-group">
+<label>Property Type *</label>
+
+<select id="property">
+    <option value="">Select Property</option>
+    <option>Apartment</option>
+    <option>Villa</option>
+    <option>Commercial</option>
+    <option>Land</option>
+</select>
+
+</div>
+
+</div>
+
+<div class="form-group">
+<label>Your Message</label>
+<textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+</div>
+
+<button type="submit" class="contact-btn">
+    SEND YOUR REQUEST
+</button>
+
+</form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+GOOGLE MAP
+==========================================-->
+
+<section class="contact-map" data-aos="fade-up">
+
+    <div class="container">
+
+        <div class="map-wrapper">
+
+            <iframe
+                src="https://www.google.com/maps?q=Chennai,Tamil%20Nadu,India&output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER SECTION ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+
+        <!-- Footer About -->
+
+        <div class="footer-col footer-about">
+
+            <a href="index.html" class="footer-logo">
+
+                <img src="Stackly-logo-Blue.webp" alt="VillaHub Logo">
+
+            </a>
+
+
+            <p>
+
+                StacklyHub is a trusted real estate agency helping
+                buyers, sellers, and investors discover premium
+                properties with confidence.
+
+            </p>
+
+
+            <div class="footer-social">
+
+                <a href="404.html">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="404.html">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Quick Links -->
+
+        <div class="footer-col">
+
+            <h3>
+                Quick Links
+            </h3>
+
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="about.html">
+                        About Us
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="properties.html">
+                        Properties
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="blog.html">
+                        Blog
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+
+
+
+        <!-- Services -->
+
+<div class="footer-col">
+
+
+    <h3>
+        Our Services
+    </h3>
+
+
+    <ul>
+
+        <li>
+            <a href="404.html">
+                Residential Properties
+            </a>
+        </li>
+
+
+        <li>
+            <a href="404.html">
+                Luxury Villas
+            </a>
+        </li>
+
+
+        <li>
+            <a href="404.html">
+                Commercial Spaces
+            </a>
+        </li>
+
+
+        <li>
+            <a href="404.html">
+                Property Management
+            </a>
+        </li>
+
+
+        <li>
+            <a href="404.html">
+                Interior Consultation
+            </a>
+        </li>
+
+
+        <li>
+            <a href="404.html">
+                Property Investment
+            </a>
+        </li>
+
+
+    </ul>
+
+
+</div>
+
+
+
+
+        <!-- Contact -->
+
+        <div class="footer-col footer-contact">
+
+
+            <h3>
+                Contact Us
+            </h3>
+
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+
+                Chennai, Tamil Nadu, India
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                +91 98765 43210
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                info@Stacklyhub.com
+
+            </p>
+
+
+            <p>
+
+                <i class="fa-solid fa-clock"></i>
+
+                Mon - Sat : 9AM - 6PM
+
+            </p>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- Bottom Footer -->
+
+
+    <div class="footer-bottom">
+
+
+        <p>
+
+            © 2026 StacklyHub. All Rights Reserved.
+
+        </p>
+
+
+        <div>
+
+            <a href="404.html">
+                Privacy Policy
+            </a>
+
+            <a href="404.html">
+                Terms & Conditions
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="index.js"></script>
+
+</body>
+</html>

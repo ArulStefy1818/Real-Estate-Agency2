@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StacklyHub | Client Dashboard</title>
+
+
+<link rel="stylesheet" href="client.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<!--=========================
+MOBILE MENU BUTTON
+==========================-->
+
+
+<button class="client-menu-btn" id="clientMenuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="client-overlay" id="clientOverlay"></div>
+
+
+
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+
+<aside class="client-sidebar" id="clientSidebar">
+
+
+<button class="client-close-btn" id="clientCloseBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+
+
+<!-- LOGO -->
+
+
+<a href="client.html" class="client-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+
+<!-- MENU -->
+
+
+<ul>
+
+
+<li>
+<a href="client.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="property-list.html">
+
+<i class="fa-solid fa-building"></i>
+
+Properties
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="my-bookings.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Bookings
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Favorites
+
+</a>
+</li>
+
+
+<li>
+<a href="client-payments.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payments
+
+</a>
+</li>
+
+
+<li>
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+</aside>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+
+
+<div class="client-main">
+
+
+
+<!-- TOP BAR -->
+
+
+<header class="client-topbar">
+
+
+<h2>
+Client Dashboard
+</h2>
+
+
+
+<div class="client-email">
+
+
+<i class="fa-solid fa-user-circle"></i>
+
+
+<span id="clientEmail">
+client@gmail.com
+</span>
+
+
+</div>
+
+
+
+</header>
+
+<!--=========================================
+PAGE BANNER
+==========================================-->
+
+<section class="booking-banner">
+
+    <div class="booking-banner-content">
+
+        <span>MY BOOKINGS</span>
+
+        <h1>Manage Your Property Bookings</h1>
+
+        <p>
+            View all your scheduled property visits, confirmed bookings,
+            payment status and booking history in one place.
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+CURRENT BOOKINGS
+==========================================-->
+
+<section class="booking-section">
+
+    <div class="section-title">
+
+        <h2>Current Bookings</h2>
+
+        <p>Your latest property bookings</p>
+
+    </div>
+
+    <div class="booking-grid">
+
+        <!-- Booking 1 -->
+
+        <div class="booking-card">
+
+            <img src="villa1.webp">
+
+            <div class="booking-content">
+
+                <span class="booking-status confirmed">
+                    Confirmed
+                </span>
+
+                <h3>Luxury Villa</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Chennai
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-calendar"></i>
+                    20 July 2026
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-clock"></i>
+                    11:00 AM
+                </p>
+
+                <div class="booking-buttons">
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                    <button class="cancel-btn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Booking 2 -->
+
+        <div class="booking-card">
+
+            <img src="apartment.webp">
+
+            <div class="booking-content">
+
+                <span class="booking-status pending">
+                    Pending
+                </span>
+
+                <h3>Premium Apartment</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Bangalore
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-calendar"></i>
+                    24 July 2026
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-clock"></i>
+                    03:30 PM
+                </p>
+
+                <div class="booking-buttons">
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                    <button class="reschedule-btn">
+                        Reschedule
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+PAYMENT SUMMARY
+==========================================-->
+
+<section class="payment-summary">
+
+    <div class="payment-card">
+
+        <i class="fa-solid fa-wallet"></i>
+
+        <h3>₹35,000</h3>
+
+        <p>Total Paid</p>
+
+    </div>
+
+    <div class="payment-card">
+
+        <i class="fa-solid fa-money-bill-wave"></i>
+
+        <h3>₹10,000</h3>
+
+        <p>Pending Amount</p>
+
+    </div>
+
+    <div class="payment-card">
+
+        <i class="fa-solid fa-file-invoice"></i>
+
+        <h3>06</h3>
+
+        <p>Invoices</p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+UPCOMING PROPERTY VISITS
+==========================================-->
+
+<section class="visit-section">
+
+    <div class="section-title">
+
+        <h2>Upcoming Property Visits</h2>
+
+    </div>
+
+    <div class="visit-list">
+
+        <div class="visit-item">
+
+            <i class="fa-solid fa-house"></i>
+
+            <div>
+
+                <h4>Luxury Villa Visit</h4>
+
+                <p>20 July 2026 • 11:00 AM • Chennai</p>
+
+            </div>
+
+        </div>
+
+        <div class="visit-item">
+
+            <i class="fa-solid fa-building"></i>
+
+            <div>
+
+                <h4>Apartment Inspection</h4>
+
+                <p>24 July 2026 • 03:30 PM • Bangalore</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+BOOKING HISTORY
+==========================================-->
+
+<section class="booking-history">
+
+    <div class="section-title">
+
+        <h2>Booking History</h2>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Property</th>
+
+                <th>Date</th>
+
+                <th>Status</th>
+
+                <th>Payment</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>Luxury Villa</td>
+
+                <td>20 Jul 2026</td>
+
+                <td>Confirmed</td>
+
+                <td>Paid</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Premium Apartment</td>
+
+                <td>24 Jul 2026</td>
+
+                <td>Pending</td>
+
+                <td>Pending</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Commercial Office</td>
+
+                <td>05 Jul 2026</td>
+
+                <td>Completed</td>
+
+                <td>Paid</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script src="client.js"></script>
+
+
+</body>
+
+</html>

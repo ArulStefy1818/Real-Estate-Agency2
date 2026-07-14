@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--==========================
+        BACKGROUND SHAPES
+    ===========================-->
+
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+
+    <!--==========================
+        LOGIN SECTION
+    ===========================-->
+
+    <section class="login-section">
+
+        <div class="login-container" data-aos="zoom-in">
+
+            <!-- Logo -->
+
+            <a href="index.html" class="login-logo">
+
+                <img src="Stackly-logo-Blue.webp"
+                    alt="StacklyHub Logo">
+
+            </a>
+
+            <!-- Heading -->
+
+            <h2>Welcome Back</h2>
+
+            <p>
+                Login to access your StacklyHub account and manage your property services.
+            </p>
+
+            <!-- Back Home -->
+
+            <a href="index.html" class="back-home">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back To Home
+
+            </a>
+
+            <!--==========================
+                LOGIN FORM
+            ===========================-->
+
+            <form id="loginForm">
+
+                <!-- Role -->
+
+                <div class="input-group">
+
+                    <label>Login As</label>
+
+                    <div class="role-dropdown">
+
+                        <button
+                            type="button"
+                            class="dropdown-btn"
+                            id="roleBtn">
+
+                            <i class="fa-solid fa-user-shield left-icon"></i>
+
+                            <span id="selectedRole">
+
+                                Select Role
+
+                            </span>
+
+                            <i class="fa-solid fa-angle-down arrow"></i>
+
+                        </button>
+
+                        <div
+                            class="dropdown-menu"
+                            id="dropdownMenu">
+
+                            <div
+                                class="dropdown-item"
+                                data-value="admin">
+
+                                <i class="fa-solid fa-user-shield"></i>
+
+                                <span>Admin</span>
+
+                            </div>
+
+                            <div
+                                class="dropdown-item"
+                                data-value="client">
+
+                                <i class="fa-solid fa-user"></i>
+
+                                <span>Client</span>
+
+                            </div>
+
+                        </div>
+
+                        <input
+                            type="hidden"
+                            id="role"
+                            name="role"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="input-group">
+
+                    <label for="email">
+
+                        Email Address
+
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter Email Address"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="input-group">
+
+                    <label for="password">
+
+                        Password
+
+                    </label>
+
+                    <div class="input-box password-box">
+
+                        <i class="fa-solid fa-lock lock-icon"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter Password"
+                            autocomplete="current-password"
+                            required>
+
+                        <i
+                            class="fa-solid fa-eye toggle-password"
+                            data-target="password"></i>
+
+                    </div>
+
+                </div>
+
+                <!-- Remember -->
+
+                <div class="login-options">
+
+                    <label class="remember">
+
+                        <input
+                            type="checkbox"
+                            id="remember">
+
+                        Remember Me
+
+                    </label>
+
+                    <a href="404.html">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+                <!-- Login Button -->
+
+                <button
+                    type="submit"
+                    class="login-btn">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+
+                    Login
+
+                </button>
+
+                <!-- Signup -->
+
+                <div class="signup-link">
+
+                    Don't have an account?
+
+                    <a href="signup.html">
+
+                        Create Account
+
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!--==========================
+        JAVASCRIPT
+    ===========================-->
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Login JS -->
+    <script src="login.js"></script>
+
+</body>
+
+</html>

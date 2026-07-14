@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StacklyHub | Client Dashboard</title>
+
+
+<link rel="stylesheet" href="client.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<!--=========================
+MOBILE MENU BUTTON
+==========================-->
+
+
+<button class="client-menu-btn" id="clientMenuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="client-overlay" id="clientOverlay"></div>
+
+
+
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+
+<aside class="client-sidebar" id="clientSidebar">
+
+
+<button class="client-close-btn" id="clientCloseBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+
+
+<!-- LOGO -->
+
+
+<a href="client.html" class="client-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+
+<!-- MENU -->
+
+
+<ul>
+
+
+<li>
+<a href="client.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="property-list.html">
+
+<i class="fa-solid fa-building"></i>
+
+Properties
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="my-bookings.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Bookings
+
+</a>
+</li>
+
+
+<li>
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Favorites
+
+</a>
+</li>
+
+
+<li>
+<a href="client-payments.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payments
+
+</a>
+</li>
+
+<li>
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+</aside>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+
+
+<div class="client-main">
+
+
+
+<!-- TOP BAR -->
+
+
+<header class="client-topbar">
+
+
+<h2>
+Client Dashboard
+</h2>
+
+
+
+<div class="client-email">
+
+
+<i class="fa-solid fa-user-circle"></i>
+
+
+<span id="clientEmail">
+client@gmail.com
+</span>
+
+
+</div>
+
+
+
+</header>
+
+<!--=========================================
+PAGE HEADING
+==========================================-->
+
+<section class="properties-banner">
+
+    <div class="banner-content">
+
+        <span>Premium Properties</span>
+
+        <h1>Browse Your Dream Property</h1>
+
+        <p>
+            Explore apartments, villas, plots and commercial spaces
+            with verified details and attractive prices.
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+PROPERTY GRID
+==========================================-->
+
+<section class="property-list-section">
+
+    <div class="property-grid">
+
+        <!-- Card 1 -->
+
+        <div class="property-card">
+
+            <img src="villa1.webp">
+
+            <div class="property-content">
+
+                <span class="property-tag">For Sale</span>
+
+                <h3>Luxury Villa</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Chennai
+                </p>
+
+                <div class="property-features">
+
+                    <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+
+                    <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+
+                    <span><i class="fa-solid fa-ruler-combined"></i> 2500 Sq.ft</span>
+
+                </div>
+
+                <h2>₹2.50 Crore</h2>
+
+                <div class="property-buttons">
+
+                    <button>
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <a href="404-client.html">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="property-card">
+
+            <img src="apartment.webp">
+
+            <div class="property-content">
+
+                <span class="property-tag">New Launch</span>
+
+                <h3>Premium Apartment</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Bangalore
+                </p>
+
+                <div class="property-features">
+
+                    <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+
+                    <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+
+                    <span><i class="fa-solid fa-ruler-combined"></i> 1600 Sq.ft</span>
+
+                </div>
+
+                <h2>₹95 Lakh</h2>
+
+                <div class="property-buttons">
+
+                    <button>
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <a href="404.html">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="property-card">
+
+            <img src="office.webp">
+
+            <div class="property-content">
+
+                <span class="property-tag">Commercial</span>
+
+                <h3>Office Space</h3>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Coimbatore
+                </p>
+
+                <div class="property-features">
+
+                    <span><i class="fa-solid fa-building"></i> Office</span>
+
+                    <span><i class="fa-solid fa-car"></i> Parking</span>
+
+                    <span><i class="fa-solid fa-ruler-combined"></i> 3200 Sq.ft</span>
+
+                </div>
+
+                <h2>₹1.35 Crore</h2>
+
+                <div class="property-buttons">
+
+                    <button>
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                    <a href="404.html">
+                        View Details
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+PROPERTY STATISTICS
+==========================================-->
+
+<section class="property-stats">
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-building"></i>
+
+        <h3>450+</h3>
+
+        <p>Available Properties</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h3>1200+</h3>
+
+        <p>Happy Clients</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h3>35+</h3>
+
+        <p>Prime Locations</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-award"></i>
+
+        <h3>15+</h3>
+
+        <p>Years Experience</p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+RECENTLY VIEWED
+==========================================-->
+
+<section class="recent-properties">
+
+    <h2>Recently Viewed Properties</h2>
+
+    <div class="recent-grid">
+
+        <div class="recent-card">
+
+            <img src="villa2.webp">
+
+            <h4>Beach Villa</h4>
+
+            <span>₹3.20 Crore</span>
+
+        </div>
+
+        <div class="recent-card">
+
+            <img src="apartment.webp">
+
+            <h4>Modern Apartment</h4>
+
+            <span>₹78 Lakh</span>
+
+        </div>
+
+        <div class="recent-card">
+
+            <img src="office.webp">
+
+            <h4>Business Office</h4>
+
+            <span>₹1.90 Crore</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="client.js"></script>
+
+
+</body>
+
+</html>

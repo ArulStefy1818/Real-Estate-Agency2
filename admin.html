@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+MOBILE MENU
+==========================-->
+
+<button class="menu-btn" id="menuBtn">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" id="closeBtn">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Logo -->
+
+    <a href="admin.html" class="logo">
+
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+    </a>
+
+    <!-- Menu -->
+
+    <ul>
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-properties.html">
+                <i class="fa-solid fa-building"></i>
+                Properties
+            </a>
+        </li>
+
+        <li>
+            <a href="customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="bookings.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Bookings
+            </a>
+        </li>
+
+        <li>
+            <a href="payments.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Payments
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Quick Actions -->
+
+    <div class="quick-actions">
+
+        <h2>Quick Actions</h2>
+
+        <div class="action-grid">
+
+            <a href="404-admin.html" class="action-card">
+
+                <i class="fa-solid fa-plus"></i>
+
+                <span>Add Property</span>
+
+            </a>
+
+            <a href="404-admin.html" class="action-card">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <span>Add Agent</span>
+
+            </a>
+
+            <a href="404-admin.html" class="action-card">
+
+                <i class="fa-solid fa-file-circle-plus"></i>
+
+                <span>Create Report</span>
+
+            </a>
+
+            <a href="404-admin.html" class="action-card">
+
+                <i class="fa-solid fa-envelope-open-text"></i>
+
+                <span>Messages</span>
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Recent Properties -->
+
+    <div class="table-box">
+
+        <div class="table-title">
+
+            <h2>Recent Properties</h2>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Property</th>
+
+                    <th>Location</th>
+
+                    <th>Price</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>#101</td>
+
+                    <td>Luxury Villa</td>
+
+                    <td>Chennai</td>
+
+                    <td>₹2.5 Cr</td>
+
+                    <td>Available</td>
+
+                    <td>
+    <button class="view-btn"
+    onclick="viewProperty(this)">
+        View
+    </button>
+</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>#102</td>
+
+                    <td>Modern Apartment</td>
+
+                    <td>Bangalore</td>
+
+                    <td>₹85 Lakh</td>
+
+                    <td>Sold</td>
+
+                    <td>
+    <button class="view-btn"
+    onclick="viewProperty(this)">
+        View
+    </button>
+</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>#103</td>
+
+                    <td>Commercial Office</td>
+
+                    <td>Hyderabad</td>
+
+                    <td>₹1.2 Cr</td>
+
+                    <td>Available</td>
+
+                    <td>
+    <button class="view-btn"
+    onclick="viewProperty(this)">
+        View
+    </button>
+</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>#104</td>
+
+                    <td>Farm House</td>
+
+                    <td>Coimbatore</td>
+
+                    <td>₹95 Lakh</td>
+
+                    <td>Pending</td>
+
+                    <td>
+    <button class="view-btn"
+    onclick="viewProperty(this)">
+        View
+    </button>
+</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!--================================
+ADMIN ANALYTICS SECTION
+=================================-->
+
+<section class="analytics-section">
+
+
+<!-- LEFT ANALYTICS -->
+
+<div class="analytics-left">
+
+
+<div class="analytics-header">
+
+<h2>Property Analytics</h2>
+
+<p>Overview of your real estate performance</p>
+
+</div>
+
+
+
+<div class="analytics-row">
+
+
+<div class="analytics-item">
+
+<i class="fa-solid fa-building"></i>
+
+<div>
+
+<h3>245</h3>
+
+<span>Total Listings</span>
+
+</div>
+
+</div>
+
+
+
+<div class="analytics-item">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<div>
+
+<h3>78%</h3>
+
+<span>Growth Rate</span>
+
+</div>
+
+</div>
+
+
+
+<div class="analytics-item">
+
+<i class="fa-solid fa-wallet"></i>
+
+<div>
+
+<h3>₹8.5 Cr</h3>
+
+<span>Total Revenue</span>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- PERFORMANCE GRAPH STYLE -->
+
+
+<div class="property-status">
+
+
+<h3>Property Status</h3>
+
+
+<div class="status-line">
+
+<div>
+
+<span>Available</span>
+
+<b>120</b>
+
+</div>
+
+<div class="line">
+
+<span style="width:80%"></span>
+
+</div>
+
+</div>
+
+
+
+
+<div class="status-line">
+
+<div>
+
+<span>Sold</span>
+
+<b>85</b>
+
+</div>
+
+<div class="line">
+
+<span style="width:60%"></span>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="status-line">
+
+<div>
+
+<span>Pending</span>
+
+<b>40</b>
+
+</div>
+
+<div class="line">
+
+<span style="width:35%"></span>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- RIGHT ACTIVITY -->
+
+
+<div class="analytics-right">
+
+
+<h2>Latest Updates</h2>
+
+
+
+<div class="timeline">
+
+
+<div class="timeline-item">
+
+<div class="timeline-icon">
+
+<i class="fa-solid fa-house"></i>
+
+</div>
+
+
+<div>
+
+<h4>New Property Added</h4>
+
+<p>Luxury Villa added in Chennai</p>
+
+<small>5 minutes ago</small>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-icon">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+
+<div>
+
+<h4>New Customer Registered</h4>
+
+<p>Rahul joined as buyer</p>
+
+<small>25 minutes ago</small>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="timeline-item">
+
+<div class="timeline-icon">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+</div>
+
+
+<div>
+
+<h4>Payment Received</h4>
+
+<p>₹50 Lakh transaction completed</p>
+
+<small>1 hour ago</small>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

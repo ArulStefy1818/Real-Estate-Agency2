@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+MOBILE MENU
+==========================-->
+
+<button class="menu-btn" id="menuBtn">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" id="closeBtn">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Logo -->
+
+    <a href="admin.html" class="logo">
+
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+    </a>
+
+    <!-- Menu -->
+
+    <ul>
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-properties.html">
+                <i class="fa-solid fa-building"></i>
+                Properties
+            </a>
+        </li>
+
+        <li>
+            <a href="customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="bookings.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Bookings
+            </a>
+        </li>
+
+        <li>
+            <a href="payments.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Payments
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+
+<!--=========================
+PROPERTY HEADER
+==========================-->
+
+
+<section class="property-header">
+
+
+<div>
+
+<span>REAL ESTATE MANAGEMENT</span>
+
+<h1>Manage Your Properties</h1>
+
+<p>
+Add, update and monitor all your residential
+and commercial properties from one place.
+</p>
+
+</div>
+
+
+
+<a href="404-admin.html" class="add-property-btn">
+
+<i class="fa-solid fa-plus"></i>
+Add Property
+
+</a>
+
+
+</section>
+
+
+<!--=========================
+PROPERTY CARDS
+==========================-->
+
+<div class="property-grid">
+
+<!-- CARD 1 -->
+
+
+<div class="property-card">
+
+
+<div class="property-image">
+
+
+<img src="services2.webp"
+alt="Luxury Villa">
+
+
+<span class="available">
+Available
+</span>
+
+
+</div>
+
+
+
+<div class="property-content">
+
+
+<h3>
+Luxury Modern Villa
+</h3>
+
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+Chennai, Tamil Nadu
+</p>
+
+
+
+<div class="property-info">
+
+
+<span>
+<i class="fa-solid fa-bed"></i>
+4 Beds
+</span>
+
+
+<span>
+<i class="fa-solid fa-bath"></i>
+3 Baths
+</span>
+
+
+</div>
+
+
+
+<h4>
+₹2.5 Cr
+</h4>
+
+
+
+<div class="property-actions">
+
+<a href="javascript:void(0)" 
+onclick="viewProperty(this)">
+View
+</a>
+
+
+<a href="javascript:void(0)" 
+onclick="editProperty(this)">
+Edit
+</a>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+<!-- CARD 2 -->
+
+
+<div class="property-card">
+
+
+<div class="property-image">
+
+
+<img src="apartment.webp"
+alt="Apartment">
+
+
+<span class="sold">
+Sold
+</span>
+
+
+</div>
+
+
+
+<div class="property-content">
+
+
+<h3>
+Premium Apartment
+</h3>
+
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+Bangalore
+</p>
+
+
+
+<div class="property-info">
+
+
+<span>
+<i class="fa-solid fa-bed"></i>
+3 Beds
+</span>
+
+
+<span>
+<i class="fa-solid fa-bath"></i>
+2 Baths
+</span>
+
+
+</div>
+
+
+
+<h4>
+₹85 Lakh
+</h4>
+
+
+
+<div class="property-actions">
+
+<a href="javascript:void(0)" 
+onclick="viewProperty(this)">
+View
+</a>
+
+
+<a href="javascript:void(0)" 
+onclick="editProperty(this)">
+Edit
+</a>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+<!-- CARD 3 -->
+
+
+<div class="property-card">
+
+
+<div class="property-image">
+
+
+<img src="office.webp"
+alt="Office">
+
+
+<span class="pending">
+Pending
+</span>
+
+
+</div>
+
+
+
+<div class="property-content">
+
+
+<h3>
+Corporate Office Space
+</h3>
+
+
+<p>
+<i class="fa-solid fa-location-dot"></i>
+Hyderabad
+</p>
+
+
+
+<div class="property-info">
+
+
+<span>
+<i class="fa-solid fa-building"></i>
+Commercial
+</span>
+
+
+<span>
+1500 Sqft
+</span>
+
+
+</div>
+
+
+
+<h4>
+₹1.2 Cr
+</h4>
+
+
+
+<div class="property-actions">
+
+<a href="javascript:void(0)" 
+onclick="viewProperty(this)">
+View
+</a>
+
+
+<a href="javascript:void(0)" 
+onclick="editProperty(this)">
+Edit
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

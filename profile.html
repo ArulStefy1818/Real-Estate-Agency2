@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StacklyHub | Client Dashboard</title>
+
+
+<link rel="stylesheet" href="client.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<!--=========================
+MOBILE MENU BUTTON
+==========================-->
+
+
+<button class="client-menu-btn" id="clientMenuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="client-overlay" id="clientOverlay"></div>
+
+
+
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+
+<aside class="client-sidebar" id="clientSidebar">
+
+
+<button class="client-close-btn" id="clientCloseBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+
+
+<!-- LOGO -->
+
+
+<a href="client.html" class="client-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+
+<!-- MENU -->
+
+
+<ul>
+
+
+<li>
+<a href="client.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="property-list.html">
+
+<i class="fa-solid fa-building"></i>
+
+Properties
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="my-bookings.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Bookings
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Favorites
+
+</a>
+</li>
+
+
+<li>
+<a href="client-payments.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payments
+
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+
+<i class="fa-solid fa-user"></i>
+
+Profile
+
+</a>
+</li>
+
+<li>
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+</aside>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+
+
+<div class="client-main">
+
+
+
+<!-- TOP BAR -->
+
+
+<header class="client-topbar">
+
+
+<h2>
+Client Dashboard
+</h2>
+
+
+
+<div class="client-email">
+
+
+<i class="fa-solid fa-user-circle"></i>
+
+
+<span id="clientEmail">
+client@gmail.com
+</span>
+
+
+</div>
+
+
+
+</header>
+
+<!--=========================================
+PROFILE BANNER
+==========================================-->
+
+<section class="profile-banner">
+
+    <div class="profile-banner-content">
+
+        <h1>My Profile</h1>
+
+        <p>
+            Manage your personal information and account details.
+        </p>
+
+    </div>
+
+</section>
+
+<!--=========================================
+PROFILE DETAILS
+==========================================-->
+
+<section class="profile-section">
+
+    <div class="profile-card">
+
+        <div class="profile-left">
+
+            <img src="profile.webp" alt="Profile">
+
+            <h2 id="profileName">
+                Client Name
+            </h2>
+
+            <span class="profile-status">
+                Verified Client
+            </span>
+
+        </div>
+
+        <div class="profile-right">
+
+            <div class="profile-info">
+
+                <h4>
+                    <i class="fa-solid fa-user"></i>
+                    Full Name
+                </h4>
+
+                <p id="fullName">
+                    Client Name
+                </p>
+
+            </div>
+
+            <div class="profile-info">
+
+                <h4>
+                    <i class="fa-solid fa-envelope"></i>
+                    Email Address
+                </h4>
+
+                <p id="profileEmail">
+                    client@gmail.com
+                </p>
+
+            </div>
+
+            <div class="profile-info">
+
+                <h4>
+                    <i class="fa-solid fa-phone"></i>
+                    Phone Number
+                </h4>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+            <div class="profile-info">
+
+                <h4>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Address
+                </h4>
+
+                <p>
+                    Chennai, Tamil Nadu, India
+                </p>
+
+            </div>
+
+            <div class="profile-info">
+
+                <h4>
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Member Since
+                </h4>
+
+                <p>
+                    January 2026
+                </p>
+
+            </div>
+
+            <div class="profile-actions">
+
+                <a href="404-client.html">
+
+                    <i class="fa-solid fa-user-pen"></i>
+
+                    Edit Profile
+
+                </a>
+
+                <a href="404-client.html">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Change Password
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--=========================================
+ACCOUNT SUMMARY
+==========================================-->
+
+<section class="profile-summary">
+
+    <div class="summary-card">
+
+        <i class="fa-solid fa-building"></i>
+
+        <h3>08</h3>
+
+        <p>Viewed Properties</p>
+
+    </div>
+
+    <div class="summary-card">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <h3>12</h3>
+
+        <p>Favorites</p>
+
+    </div>
+
+    <div class="summary-card">
+
+        <i class="fa-solid fa-calendar-check"></i>
+
+        <h3>05</h3>
+
+        <p>Bookings</p>
+
+    </div>
+
+    <div class="summary-card">
+
+        <i class="fa-solid fa-credit-card"></i>
+
+        <h3>04</h3>
+
+        <p>Payments</p>
+
+    </div>
+
+</section>
+
+<script src="client.js"></script>
+
+
+</body>
+
+</html>

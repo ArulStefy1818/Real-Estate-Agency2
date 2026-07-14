@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+MOBILE MENU
+==========================-->
+
+<button class="menu-btn" id="menuBtn">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" id="closeBtn">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Logo -->
+
+    <a href="admin.html" class="logo">
+
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+    </a>
+
+    <!-- Menu -->
+
+    <ul>
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-properties.html">
+                <i class="fa-solid fa-building"></i>
+                Properties
+            </a>
+        </li>
+
+        <li>
+            <a href="customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="bookings.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Bookings
+            </a>
+        </li>
+
+        <li>
+            <a href="payments.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Payments
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!--=========================
+BOOKING HEADER
+==========================-->
+
+<section class="booking-page-header">
+
+<div>
+
+<span>BOOKING MANAGEMENT</span>
+
+<h1>Manage Property Bookings</h1>
+
+<p>
+Monitor customer bookings, site visits, property reservations
+and booking status from one place.
+</p>
+
+</div>
+
+
+<a href="404-admin.html" class="booking-add-btn">
+
+<i class="fa-solid fa-calendar-plus"></i>
+Add Booking
+
+</a>
+
+</section>
+
+<!--=========================
+BOOKING TABLE
+==========================-->
+
+
+<section class="booking-details-box">
+
+
+<div class="booking-table-heading">
+
+
+<h2>Booking Details</h2>
+
+</div>
+
+<table class="booking-data-table">
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Customer</th>
+
+<th>Property</th>
+
+<th>Date</th>
+
+<th>Payment</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+<tbody>
+
+
+<tr>
+
+
+<td>#BK101</td>
+
+
+<td>
+
+<div class="booking-customer-info">
+
+<img src="teste1.webp">
+
+<span>
+Arun Kumar
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Luxury Villa
+</td>
+
+
+<td>
+15 July 2026
+</td>
+
+
+<td>
+₹2.5 Cr
+</td>
+
+
+<td>
+
+<span class="booking-confirmed">
+Confirmed
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="booking-action-view"
+onclick="viewBooking(this)">
+
+<i class="fa-solid fa-eye"></i>
+View
+
+</button>
+
+
+<button class="booking-action-edit"
+onclick="editBooking(this)">
+
+<i class="fa-solid fa-pen"></i>
+Edit
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+<tr>
+
+
+<td>#BK102</td>
+
+
+<td>
+
+<div class="booking-customer-info">
+
+<img src="teste2.webp">
+
+<span>
+Priya Sharma
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Premium Apartment
+</td>
+
+
+<td>
+20 July 2026
+</td>
+
+
+<td>
+₹85 Lakh
+</td>
+
+
+<td>
+
+<span class="booking-pending">
+Pending
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="booking-action-view"
+onclick="viewBooking(this)">
+
+<i class="fa-solid fa-eye"></i>
+View
+
+</button>
+
+
+<button class="booking-action-edit"
+onclick="editBooking(this)">
+
+<i class="fa-solid fa-pen"></i>
+Edit
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+
+<td>#BK103</td>
+
+
+<td>
+
+<div class="booking-customer-info">
+
+<img src="teste3.webp">
+
+<span>
+Rahul Singh
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+Office Space
+</td>
+
+
+<td>
+25 July 2026
+</td>
+
+
+<td>
+₹1.2 Cr
+</td>
+
+
+<td>
+
+<span class="booking-cancelled">
+Cancelled
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="booking-action-view"
+onclick="viewBooking(this)">
+
+<i class="fa-solid fa-eye"></i>
+View
+
+</button>
+
+
+<button class="booking-action-edit"
+onclick="editBooking(this)">
+
+<i class="fa-solid fa-pen"></i>
+Edit
+
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+</tbody>
+
+</table>
+
+
+</section>
+
+
+
+
+
+
+
+<!--=========================
+RECENT BOOKING ACTIVITY
+==========================-->
+
+
+<section class="booking-recent-activity">
+
+
+<h2>
+Recent Booking Activities
+</h2>
+
+
+
+<div class="booking-activity-list">
+
+
+
+<div class="booking-activity-item">
+
+
+<i class="fa-solid fa-calendar-plus"></i>
+
+
+<div>
+
+<h4>
+New Booking Created
+</h4>
+
+
+<p>
+Arun booked Luxury Villa
+</p>
+
+
+<small>
+10 minutes ago
+</small>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="booking-activity-item">
+
+
+<i class="fa-solid fa-check"></i>
+
+
+<div>
+
+<h4>
+Booking Confirmed
+</h4>
+
+
+<p>
+Priya apartment booking approved
+</p>
+
+
+<small>
+1 hour ago
+</small>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="booking-activity-item">
+
+
+<i class="fa-solid fa-ban"></i>
+
+
+<div>
+
+<h4>
+Booking Cancelled
+</h4>
+
+
+<p>
+Rahul cancelled office booking
+</p>
+
+
+<small>
+2 hours ago
+</small>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

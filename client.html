@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StacklyHub | Client Dashboard</title>
+
+
+<link rel="stylesheet" href="client.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+</head>
+
+
+<body>
+
+
+<!--=========================
+MOBILE MENU BUTTON
+==========================-->
+
+
+<button class="client-menu-btn" id="clientMenuBtn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+
+
+<div class="client-overlay" id="clientOverlay"></div>
+
+
+
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+
+<aside class="client-sidebar" id="clientSidebar">
+
+
+<button class="client-close-btn" id="clientCloseBtn">
+
+<i class="fa-solid fa-xmark"></i>
+
+</button>
+
+
+
+<!-- LOGO -->
+
+
+<a href="client.html" class="client-logo">
+
+<img src="Stackly-logo-Blue.webp">
+
+</a>
+
+
+<!-- MENU -->
+
+
+<ul>
+
+
+<li>
+<a href="client.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+</li>
+
+
+
+<li>
+<a href="property-list.html">
+
+<i class="fa-solid fa-building"></i>
+
+Properties
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="my-bookings.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+My Bookings
+
+</a>
+</li>
+
+
+
+
+<li>
+<a href="favorites.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Favorites
+
+</a>
+</li>
+
+
+<li>
+<a href="client-payments.html">
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payments
+
+</a>
+</li>
+
+<li>
+<a href="index.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+</li>
+
+
+
+</ul>
+
+
+</aside>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+
+
+<div class="client-main">
+
+
+
+<!-- TOP BAR -->
+
+
+<header class="client-topbar">
+
+
+<h2>
+Client Dashboard
+</h2>
+
+
+
+<div class="client-email">
+
+
+<i class="fa-solid fa-user-circle"></i>
+
+
+<span id="clientEmail">
+client@gmail.com
+</span>
+
+
+</div>
+
+
+
+</header>
+
+<!--=========================
+WELCOME SECTION
+==========================-->
+
+<section class="client-banner">
+
+
+<div>
+
+
+<span>
+REAL ESTATE AGENCY
+</span>
+
+
+<h1>
+Find Your Dream Property
+</h1>
+
+
+<p>
+Explore premium villas, apartments and commercial spaces
+with trusted property experts.
+</p>
+
+
+</div>
+
+
+
+<a href="404-client.html"
+class="explore-btn">
+
+<i class="fa-solid fa-search"></i>
+
+Explore Properties
+
+</a>
+
+</section>
+
+<!--=========================
+PROPERTY LISTING
+==========================-->
+
+<section class="property-section">
+
+
+<div class="section-title">
+
+
+<h2>
+Featured Properties
+</h2>
+
+
+<p>
+Latest premium properties available
+</p>
+
+
+</div>
+
+<div class="property-grid">
+
+<div class="property-card">
+
+
+<img src="villa1.webp">
+
+
+
+<div class="property-content">
+
+
+<h3>
+Luxury Villa
+</h3>
+
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Chennai
+
+</p>
+
+
+
+<h4>
+₹2.5 Crore
+</h4>
+
+
+
+<div class="property-buttons">
+
+
+<button>
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+
+
+<a href="404-client.html">
+
+View Details
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+<div class="property-card">
+
+
+<img src="apartment.webp">
+
+
+
+<div class="property-content">
+
+
+<h3>
+Premium Apartment
+</h3>
+
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Bangalore
+
+</p>
+
+
+
+<h4>
+₹85 Lakh
+</h4>
+
+
+
+<div class="property-buttons">
+
+
+<button>
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+
+
+<a href="404-client.html">
+
+View Details
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+<div class="property-card">
+
+
+<img src="office.webp">
+
+
+
+<div class="property-content">
+
+
+<h3>
+Commercial Office
+</h3>
+
+
+<p>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Coimbatore
+
+</p>
+
+
+
+<h4>
+₹1.2 Crore
+</h4>
+
+
+
+<div class="property-buttons">
+
+
+<button>
+
+<i class="fa-solid fa-heart"></i>
+
+</button>
+
+<a href="404-client.html">
+
+View Details
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+<!--=========================
+RECENT ACTIVITY
+==========================-->
+
+<section class="client-activity">
+
+
+<h2>
+Recent Activities
+</h2>
+
+<div class="activity-box">
+
+
+<div>
+
+<i class="fa-solid fa-house"></i>
+
+</div>
+
+
+<div>
+
+<h4>
+New Property Added
+</h4>
+
+<p>
+Luxury Villa added in Chennai
+</p>
+
+<small>
+10 minutes ago
+</small>
+
+
+</div>
+
+
+</div>
+
+
+<div class="activity-box">
+
+
+<div>
+
+<i class="fa-solid fa-calendar-check"></i>
+
+</div>
+
+
+<div>
+
+<h4>
+Booking Confirmed
+</h4>
+
+<p>
+Your apartment booking approved
+</p>
+
+<small>
+Yesterday
+</small>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+</div>
+
+<script src="client.js"></script>
+
+
+</body>
+
+</html>

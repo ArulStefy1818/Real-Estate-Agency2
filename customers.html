@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StacklyHub | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+MOBILE MENU
+==========================-->
+
+<button class="menu-btn" id="menuBtn">
+
+    <i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div class="overlay" id="overlay"></div>
+
+<!--=========================
+SIDEBAR
+==========================-->
+
+<div class="sidebar" id="sidebar">
+
+    <button class="close-btn" id="closeBtn">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <!-- Logo -->
+
+    <a href="admin.html" class="logo">
+
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+
+    </a>
+
+    <!-- Menu -->
+
+    <ul>
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-properties.html">
+                <i class="fa-solid fa-building"></i>
+                Properties
+            </a>
+        </li>
+
+        <li>
+            <a href="customers.html">
+                <i class="fa-solid fa-users"></i>
+                Customers
+            </a>
+        </li>
+
+        <li>
+            <a href="bookings.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Bookings
+            </a>
+        </li>
+
+        <li>
+            <a href="payments.html">
+                <i class="fa-solid fa-credit-card"></i>
+                Payments
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!--=========================
+MAIN CONTENT
+==========================-->
+
+<div class="main">
+
+    <!-- Topbar -->
+
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="admin-profile">
+
+            <i class="fa-solid fa-user-circle"></i>
+
+            <span id="adminEmail">
+                admin@gmail.com
+            </span>
+
+        </div>
+
+    </div>
+
+    <!--=========================
+CUSTOMER HEADER
+==========================-->
+
+<section class="customer-header">
+
+    <div>
+
+        <span>CUSTOMER MANAGEMENT</span>
+
+        <h1>Manage Your Customers</h1>
+
+        <p>
+            Track customer details, enquiries, property interests
+            and customer activities easily.
+        </p>
+
+    </div>
+
+
+    <a href="404-admin.html" class="add-customer-btn">
+
+        <i class="fa-solid fa-user-plus"></i>
+        Add Customer
+
+    </a>
+
+
+</section>
+
+
+<!--=========================
+CUSTOMER TABLE
+==========================-->
+
+<section class="customer-table-box">
+
+
+<div class="table-heading">
+
+<h2>Customer Details</h2>
+
+
+</div>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Customer</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Interested Property</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody>
+
+
+
+<tr>
+
+<td>#201</td>
+
+<td>
+<div class="customer-name">
+
+<img src="teste1.webp">
+
+<span>
+Arun Kumar
+</span>
+
+</div>
+</td>
+
+
+<td>
+arun@gmail.com
+</td>
+
+
+<td>
+9876543210
+</td>
+
+
+<td>
+Luxury Villa
+</td>
+
+
+<td>
+<span class="active">
+Active
+</span>
+</td>
+
+
+<td>
+
+<button class="customer-view-btn"
+onclick="viewCustomer(this)">
+    <i class="fa-solid fa-eye"></i>
+    View
+</button>
+
+
+<button class="customer-edit-btn"
+onclick="editCustomer(this)">
+    <i class="fa-solid fa-pen-to-square"></i>
+    Edit
+</button>
+
+
+</td>
+
+
+</tr>
+
+<tr>
+
+<td>#202</td>
+
+<td>
+
+<div class="customer-name">
+
+<img src="teste2.webp">
+
+<span>
+Priya Sharma
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+priya@gmail.com
+</td>
+
+
+<td>
+8765432109
+</td>
+
+
+<td>
+Premium Apartment
+</td>
+
+
+<td>
+
+<span class="pending">
+Pending
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="customer-view-btn"
+onclick="viewCustomer(this)">
+    <i class="fa-solid fa-eye"></i>
+    View
+</button>
+
+
+<button class="customer-edit-btn"
+onclick="editCustomer(this)">
+    <i class="fa-solid fa-pen-to-square"></i>
+    Edit
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+<tr>
+
+<td>#203</td>
+
+
+<td>
+
+<div class="customer-name">
+
+<img src="teste3.webp">
+
+<span>
+Rahul Singh
+</span>
+
+</div>
+
+</td>
+
+
+<td>
+rahul@gmail.com
+</td>
+
+
+<td>
+7654321098
+</td>
+
+
+<td>
+Office Space
+</td>
+
+
+<td>
+
+<span class="inactive">
+Inactive
+</span>
+
+</td>
+
+
+<td>
+
+
+<button class="customer-view-btn"
+onclick="viewCustomer(this)">
+    <i class="fa-solid fa-eye"></i>
+    View
+</button>
+
+
+<button class="customer-edit-btn"
+onclick="editCustomer(this)">
+    <i class="fa-solid fa-pen-to-square"></i>
+    Edit
+</button>
+
+
+</td>
+
+
+</tr>
+
+
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+
+
+
+<!--=========================
+RECENT CUSTOMER ACTIVITY
+==========================-->
+
+<section class="customer-activity">
+
+
+<h2>Recent Customer Activities</h2>
+
+
+
+<div class="activity-list">
+
+
+<div class="activity-item">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<div>
+
+<h4>
+New Customer Registered
+</h4>
+
+<p>
+Vijay joined as a property buyer
+</p>
+
+<small>
+10 minutes ago
+</small>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="activity-item">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<div>
+
+<h4>
+Site Visit Scheduled
+</h4>
+
+<p>
+Meena booked Villa inspection
+</p>
+
+<small>
+30 minutes ago
+</small>
+
+</div>
+
+</div>
+
+
+
+
+
+<div class="activity-item">
+
+<i class="fa-solid fa-credit-card"></i>
+
+<div>
+
+<h4>
+Payment Completed
+</h4>
+
+<p>
+Rahul completed property payment
+</p>
+
+<small>
+1 hour ago
+</small>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>
